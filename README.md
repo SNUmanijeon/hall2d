@@ -4,7 +4,7 @@ A small, non-neutral two-fluid plasma simulator and an **independent partial rep
 
 This is the paper's square Penning-type test problem. It isolates cross-field transport and rotating structures relevant to Hall thrusters. It has no discharge channel, applied axial voltage, cathode, or neutral gas kinetics. It cannot predict thrust.
 
-[Read the six-page study](example/replication.pdf) · [Panel comparisons](example/comparison.csv) · [Digitization and uncertainty](reference/README.md) · [Numerical method](METHOD.md)
+[Read the six-page study](example/replication.pdf) · [Panel comparisons](example/comparison.csv) · [Digitization and uncertainty](reference/README.md) · [Numerical method](METHOD.md) · [Research papers](References/)
 
 ![Comparison of simulated and digitized electron density](example/density.png)
 
