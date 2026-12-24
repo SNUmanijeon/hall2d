@@ -34,7 +34,7 @@ The main initial condition is uniform, at rest and neutral. The optional perturb
 | $n_0=2.8\times10^{15}$ m⁻³ | The contour-based mean electron density in Fig. 2 is about 2.6 × 10¹⁵ m⁻³. Conserved ion density should exceed that mean because of sheath charge. The exact initial density is unknown. |
 | Side $L=8$ mm | At 2 eV the argon ion sound speed is about 2.2 km/s. The observed change over 1–3 μs suggests a half-width of a few mm. The plots carry no length axis. We chose a compact box in this range to resolve the initial Debye length on a CPU. |
 | $\phi=0$ V on the four faces | Common grounded-wall choice. The paper gives no explicit potential boundary condition. |
-| Kinetic fluxes | The paper cites Sahu et al. (2020) for the boundary treatment without giving the formulas. We use the outgoing part of the local drifting Maxwellian, no incoming particles, no separate sheath transmission factor and no secondary emission. |
+| Kinetic fluxes | The outgoing moments follow the shifted-Maxwellian integral in [Sahu et al. (2020), §II.D, Eq. (17)](https://doi.org/10.1063/5.0021474). We assume no incoming particles, no separate sheath transmission factor and no secondary emission. See the [comparison with Ref. 15](PARAMETERS.md#what-ref-15-establishes). |
 | 64 cells per side, limiter 2, CFL 0.45 | Numerical choices for these runs. The paper does not specify the resolution, time step or limiter parameters. |
 
 ### Wall moments and source
